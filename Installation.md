@@ -89,3 +89,36 @@ Example: enabling the **Now Playing** page:
 #   vars:
 #     HA_BASE_URL: "http://homeassistant.local:8123"  # Used to get preview images
 #     MEDIA_PLAYER_ENTITY: "media_player.your_media_player"
+```
+
+📷 *Image placeholder: screenshot of Now Playing page running on M-1.*
+
+Other optional pages include:
+- Music visualizer
+- Media/video streaming (YouTube, GIFs, etc.)
+- Custom dashboards
+
+---
+
+## Streaming GIFs, Videos, and YouTube
+
+To stream animated GIFs, videos, or YouTube content to your M-1, you must also install the **[Media Proxy add-on](https://github.com/stuartparmenter/media-proxy)** for Home Assistant.
+
+1. Follow the instructions in the [media-proxy repository](https://github.com/stuartparmenter/media-proxy).
+2. Once installed, the M-1 can connect through media-proxy to handle streaming sources.
+3. Configure ESPHome packages that use media streaming, and they will automatically route through the add-on.
+
+📷 *Image placeholder: screenshot of streaming video playing on M-1.*
+
+---
+
+## Next Steps
+
+Once installed and adopted, you can:
+- Add your own custom LVGL pages.
+- Change the number or layout of panels.
+- Enable advanced effects like real-time audio visualization or video streaming.
+
+---
+
+✨ That’s it! Your Apollo M-1 is now ready to use with Home Assistant.
