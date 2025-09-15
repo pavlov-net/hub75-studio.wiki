@@ -7,14 +7,14 @@ This guide walks you through installing the Apollo Automation M-1 firmware and i
 ## Requirements
 
 * [Apollo Automation M-1 LED Matrix](https://apolloautomation.com/products/m-1-led-matrix)  
-* ESPHome **2025.8.x+**  
-* Home Assistant **2025.8.x+**
+* [ESPHome](https://esphome.io/) **2025.8.x+**  
+* [Home Assistant](https://www.home-assistant.io/) **2025.8.x+**
 
 ---
 
 ## Step 1: Connect Your Device
 
-1. Plug your M-1 device into your computer using a USB cable.  
+1. Plug your M-1 controller into your computer using a USB cable.  
 2. Open the [Apollo M-1 Web Installer](https://stuartparmenter.github.io/apollo-m1-playground/).  
 
 📷 *Image placeholder: screenshot of the Web Installer homepage.*
@@ -24,7 +24,7 @@ This guide walks you through installing the Apollo Automation M-1 firmware and i
 ## Step 2: Select Your Controller Revision
 
 Your M-1 controller revision is printed on the board.  
-> ⚠️ If your device is already attached to a panel, the printing is on the inside, so you may need to pop it off to check.
+> ⚠️ If your controller is already attached to a panel, the revision is on the inside, so you may need to pop it off to check.
 
 * If you choose the wrong revision, don’t worry—you won’t brick the device. You might just get a blank display and can simply try the other option.
 
@@ -35,7 +35,7 @@ Your M-1 controller revision is printed on the board.
 ## Step 3: Flash the Firmware
 
 1. In the Web Installer, click **Connect**.  
-2. Select the USB port your device is connected to.  
+2. Select the USB port your controller is connected to.  
 3. Click **Install `stuartparmenter.apollo-m1-playground`**.  
 
 📷 *Image placeholder: screenshot of Web Installer showing connect + install buttons.*
