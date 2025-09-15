@@ -1,0 +1,90 @@
+# Apollo M-1 Installation Guide
+
+This guide walks you through installing the Apollo Automation M-1 firmware and integrating it with Home Assistant.
+
+---
+
+## Requirements
+
+* [Apollo Automation M-1 LED Matrix](https://apolloautomation.com/products/m-1-led-matrix)  
+* ESPHome **2025.8.x+**  
+* Home Assistant **2025.8.x+**
+
+---
+
+## Step 1: Connect Your Device
+
+1. Plug your M-1 device into your computer using a USB cable.  
+2. Open the [Apollo M-1 Web Installer](https://stuartparmenter.github.io/apollo-m1-playground/).  
+
+📷 *Image placeholder: screenshot of the Web Installer homepage.*
+
+---
+
+## Step 2: Select Your Controller Revision
+
+Your M-1 controller revision is printed on the board.  
+> ⚠️ If your device is already attached to a panel, the printing is on the inside, so you may need to pop it off to check.
+
+* If you choose the wrong revision, don’t worry—you won’t brick the device. You might just get a blank display and can simply try the other option.
+
+📷 *Image placeholder: close-up photo of controller board showing revision number.*
+
+---
+
+## Step 3: Flash the Firmware
+
+1. In the Web Installer, click **Connect**.  
+2. Select the USB port your device is connected to.  
+3. Click **Install `stuartparmenter.apollo-m1-playground`**.  
+
+📷 *Image placeholder: screenshot of Web Installer showing connect + install buttons.*
+
+The tool will erase, flash, and install the firmware. Once finished:
+
+- You will be prompted to **set up Wi-Fi**.  
+- You will then be asked to **add the device to Home Assistant**.  
+
+👉 If you don’t already have ESPHome set up in Home Assistant, install the **ESPHome integration** first.
+
+---
+
+## Step 4: Adopt the Device in ESPHome
+
+To unlock advanced features, install the **ESPHome Builder add-on** in Home Assistant and adopt the M-1.
+
+1. In Home Assistant, go to ESPHome and choose **Adopt** for the M-1.  
+2. ESPHome will generate a configuration based on your revision and re-flash the device.  
+   *This may take a few minutes depending on your hardware.*  
+
+📷 *Image placeholder: screenshot of ESPHome showing Adopt dialog.*
+
+After adoption:
+- Automatic firmware updates from the Web Installer stop.  
+- You now have full control over configuration, including adding pages and features.  
+
+---
+
+## Step 5: Customize Your Configuration
+
+The base configuration for your revision is available here:
+
+- [apollo-m1-rev4.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-m1-rev4.yaml)  
+- [apollo-m1-rev7.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-m1-rev7.yaml)  
+
+You can always pull the latest updates for your adopted device from these files.
+
+---
+
+## Optional Features
+
+Some packages are included but disabled by default. To enable them, uncomment their entries in your ESPHome config.
+
+Example: enabling the **Now Playing** page:
+
+```yaml
+# "Now Playing" media player page
+# - path: packages/page-now-playing.yaml
+#   vars:
+#     HA_BASE_URL: "http://homeassistant.local:8123"  # Used to get preview images
+#     MEDIA_PLAYER_ENTITY: "media_player.your_media_player"
