@@ -71,7 +71,7 @@ After adoption:
 The base configuration for your revision is available here:
 
 - [apollo-m1-rev4.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-m1-rev4.yaml)  
-- [apollo-m1-rev7.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-m1-rev7.yaml)  
+- [apollo-m1-rev6.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-m1-rev6.yaml)  
 
 You can always pull the latest updates for your adopted device from these files.
 
