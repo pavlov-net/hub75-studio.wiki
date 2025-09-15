@@ -17,7 +17,7 @@ This guide walks you through installing the Apollo Automation M-1 firmware and i
 1. Plug your M-1 controller into your computer using a USB cable.  
 2. Open the [Apollo M-1 Web Installer](https://stuartparmenter.github.io/apollo-m1-playground/).  
 
-📷 *Image placeholder: screenshot of the Web Installer homepage.*
+![install-page](https://github.com/user-attachments/assets/fad76705-e25f-4b0a-b56a-4dd6d1ad3717)
 
 ---
 
@@ -28,7 +28,8 @@ Your M-1 controller revision is printed on the board.
 
 * If you choose the wrong revision, don’t worry—you won’t brick the device. You might just get a blank display and can simply try the other option.
 
-📷 *Image placeholder: close-up photo of controller board showing revision number.*
+![rev6-controller](https://github.com/user-attachments/assets/8cce518e-98d6-4bf5-be8d-81377761c8c9)
+
 
 ---
 
