@@ -70,8 +70,9 @@ After adoption:
 
 The base configuration for your revision is available here:
 
-- [apollo-m1-rev4.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-m1-rev4.yaml)  
-- [apollo-m1-rev6.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-m1-rev6.yaml)  
+- [apollo-automatio-m1-rev4.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-automation-m1-rev4.yaml)  
+- [apollo-automatio-m1-rev6.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-automatio-m1-rev6.yaml)  
+- [adafruit-matrix-portal-s3.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/adafruit-matrix-portal-s3.yaml)  
 
 You can always pull the latest updates for your adopted device from these files.
 
@@ -84,11 +85,13 @@ Some packages are included but disabled by default. To enable them, uncomment th
 Example: enabling the **Now Playing** page:
 
 ```yaml
-# "Now Playing" media player page
-# - path: packages/page-now-playing.yaml
-#   vars:
-#     HA_BASE_URL: "http://homeassistant.local:8123"  # Used to get preview images
-#     MEDIA_PLAYER_ENTITY: "media_player.your_media_player"
+    "Now Playing" media player page
+    - path: packages/pages/now-playing.yaml
+      vars:
+        uid: "living_room"
+        page_friendly_name: "Now Playing - Living Room"
+        ha_base_url: "http://homeassistant.local:8123"
+        media_player_entity: "media_player.living_room"
 ```
 
 📷 *Image placeholder: screenshot of Now Playing page running on M-1.*
@@ -102,9 +105,9 @@ Other optional pages include:
 
 ## Streaming GIFs, Videos, and YouTube
 
-To stream animated GIFs, videos, or YouTube content to your M-1, you must also install the **[Media Proxy add-on](https://github.com/stuartparmenter/media-proxy)** for Home Assistant.
+To stream animated GIFs, videos, or YouTube content to your M-1, you must also install the **[Media Proxy](https://github.com/stuartparmenter/media-proxy)** for Home Assistant.
 
-1. Follow the instructions in the [media-proxy repository](https://github.com/stuartparmenter/media-proxy).
+1. Follow the instructions in the [media-proxy-addon repository](https://github.com/stuartparmenter/media-proxy-addon).
 2. Once installed, the M-1 can connect through media-proxy to handle streaming sources.
 3. Configure ESPHome packages that use media streaming, and they will automatically route through the add-on.
 
