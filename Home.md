@@ -1,3 +1,3 @@
-Welcome to the apollo-m1-playground wiki!
+Welcome to the HUB75 Studio wiki!
 
-[Installation Instructions](/stuartparmenter/apollo-m1-playground/wiki/Installation)
+[Installation Instructions](/stuartparmenter/hub75-studio/wiki/Installation)
