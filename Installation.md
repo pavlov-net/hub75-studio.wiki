@@ -1,21 +1,21 @@
-# Apollo M-1 Installation Guide
+# HUB75 Studio Installation Guide
 
-This guide walks you through installing the Apollo Automation M-1 firmware and integrating it with Home Assistant.
+This guide walks you through installing the HUB75 Studio firmware and integrating it with Home Assistant.
 
 ---
 
 ## Requirements
 
 * [Apollo Automation M-1 LED Matrix](https://apolloautomation.com/products/m-1-led-matrix)  
-* [ESPHome](https://esphome.io/) **2025.8.x+**  
-* [Home Assistant](https://www.home-assistant.io/) **2025.8.x+**
+* [ESPHome](https://esphome.io/) **2025.10.x+**  
+* [Home Assistant](https://www.home-assistant.io/) **2025.10.x+**
 
 ---
 
 ## Step 1: Connect Your Device
 
 1. Plug your M-1 controller into your computer using a USB cable.  
-2. Open the [Apollo M-1 Web Installer](https://stuartparmenter.github.io/apollo-m1-playground/).  
+2. Open the [HUB75 Studio Web Installer](https://stuartparmenter.github.io/hub75-studio/).  
 
 ![install-page](https://github.com/user-attachments/assets/fad76705-e25f-4b0a-b56a-4dd6d1ad3717)
 
@@ -37,7 +37,7 @@ Your M-1 controller revision is printed on the board.
 
 1. In the Web Installer, click **Connect**.  
 2. Select the USB port your controller is connected to.  
-3. Click **Install `stuartparmenter.apollo-m1-playground`**.  
+3. Click **Install `stuartparmenter.hub75-studio`**.  
 
 📷 *Image placeholder: screenshot of Web Installer showing connect + install buttons.*
 
@@ -70,9 +70,9 @@ After adoption:
 
 The base configuration for your revision is available here:
 
-- [apollo-automatio-m1-rev4.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-automation-m1-rev4.yaml)  
-- [apollo-automatio-m1-rev6.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/apollo-automatio-m1-rev6.yaml)  
-- [adafruit-matrix-portal-s3.yaml](https://github.com/stuartparmenter/apollo-m1-playground/blob/main/adafruit-matrix-portal-s3.yaml)  
+- [apollo-automatio-m1-rev4.yaml](https://github.com/stuartparmenter/hub75-studio/blob/main/apollo-automation-m1-rev4.yaml)  
+- [apollo-automatio-m1-rev6.yaml](https://github.com/stuartparmenter/hub75-studio/blob/main/apollo-automatio-m1-rev6.yaml)  
+- [adafruit-matrix-portal-s3.yaml](https://github.com/stuartparmenter/hub75-studio/blob/main/adafruit-matrix-portal-s3.yaml)  
 
 You can always pull the latest updates for your adopted device from these files.
 
@@ -124,4 +124,4 @@ Once installed and adopted, you can:
 
 ---
 
-✨ That’s it! Your Apollo M-1 is now ready to use with Home Assistant.
+✨ That’s it! Your HUB75 controller is now ready to use with Home Assistant.
