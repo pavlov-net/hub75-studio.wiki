@@ -6,27 +6,29 @@ This guide walks you through installing the HUB75 Studio firmware and integratin
 
 ## Requirements
 
-* [Apollo Automation M-1 LED Matrix](https://apolloautomation.com/products/m-1-led-matrix)  
-* [ESPHome](https://esphome.io/) **2025.10.x+**  
+* A supported HUB75 controller (see [Supported Hardware](https://github.com/stuartparmenter/hub75-studio#supported-hardware) for latest list)
+  - Apollo Automation M‑1 (rev4 or rev6)
+  - Adafruit Matrix Portal S3
+* [ESPHome](https://esphome.io/) **2025.10.x+**
 * [Home Assistant](https://www.home-assistant.io/) **2025.10.x+**
 
 ---
 
 ## Step 1: Connect Your Device
 
-1. Plug your M-1 controller into your computer using a USB cable.  
+1. Plug your controller into your computer using a USB cable.
 2. Open the [HUB75 Studio Web Installer](https://stuartparmenter.github.io/hub75-studio/).  
 
 ![install-page](https://github.com/user-attachments/assets/fad76705-e25f-4b0a-b56a-4dd6d1ad3717)
 
 ---
 
-## Step 2: Select Your Controller Revision
+## Step 2: Select Your Controller
 
-Your M-1 controller revision is printed on the board.  
-> ⚠️ If your controller is already attached to a panel, the revision is on the inside, so you may need to pop it off to check.
+Select your controller type from the Web Installer. For Apollo M‑1 controllers, the revision is printed on the board.
+> ⚠️ If your controller is already attached to a panel, the revision label is on the inside, so you may need to detach it to check.
 
-* If you choose the wrong revision, don’t worry—you won’t brick the device. You might just get a blank display and can simply try the other option.
+* If you choose the wrong controller/revision, don't worry—you won't brick the device. You might just get a blank display and can simply try a different option.
 
 ![rev6-controller](https://github.com/user-attachments/assets/8cce518e-98d6-4bf5-be8d-81377761c8c9)
 
@@ -52,29 +54,31 @@ The tool will erase, flash, and install the firmware. Once finished:
 
 ## Step 4: Adopt the Device in ESPHome
 
-To unlock advanced features, install the **ESPHome Builder add-on** in Home Assistant and adopt the M-1.
+To unlock advanced features, install the **ESPHome Builder add-on** in Home Assistant and adopt your device.
 
-1. In Home Assistant, go to ESPHome and choose **Adopt** for the M-1.  
-2. ESPHome will generate a configuration based on your revision and re-flash the device.  
-   *This may take a few minutes depending on your hardware.*  
+1. In Home Assistant, go to ESPHome and choose **Adopt** for your device.
+2. ESPHome will generate a configuration based on your controller and re-flash the device.
+   *This may take a few minutes depending on your hardware.*
 
 📷 *Image placeholder: screenshot of ESPHome showing Adopt dialog.*
 
 After adoption:
-- Automatic firmware updates from the Web Installer stop.  
+- Automatic firmware updates from the Web Installer stop.
 - You now have full control over configuration, including adding pages and features.  
 
 ---
 
 ## Step 5: Customize Your Configuration
 
-The base configuration for your revision is available here:
+The base configuration for your controller is available here:
 
-- [apollo-automatio-m1-rev4.yaml](https://github.com/stuartparmenter/hub75-studio/blob/main/apollo-automation-m1-rev4.yaml)  
-- [apollo-automatio-m1-rev6.yaml](https://github.com/stuartparmenter/hub75-studio/blob/main/apollo-automatio-m1-rev6.yaml)  
+- [apollo-automation-m1-rev4.yaml](https://github.com/stuartparmenter/hub75-studio/blob/main/apollo-automation-m1-rev4.yaml)  
+- [apollo-automation-m1-rev6.yaml](https://github.com/stuartparmenter/hub75-studio/blob/main/apollo-automatio-m1-rev6.yaml)  
 - [adafruit-matrix-portal-s3.yaml](https://github.com/stuartparmenter/hub75-studio/blob/main/adafruit-matrix-portal-s3.yaml)  
 
 You can always pull the latest updates for your adopted device from these files.
+
+See the [Customization Guide](Customization) for detailed information on configuring your device.
 
 ---
 
@@ -105,13 +109,13 @@ Other optional pages include:
 
 ## Streaming GIFs, Videos, and YouTube
 
-To stream animated GIFs, videos, or YouTube content to your M-1, you must also install the **[Media Proxy](https://github.com/stuartparmenter/media-proxy)** for Home Assistant.
+To stream animated GIFs, videos, or YouTube content to your display, you must also install the **[Media Proxy](https://github.com/stuartparmenter/media-proxy)** for Home Assistant.
 
 1. Follow the instructions in the [media-proxy-addon repository](https://github.com/stuartparmenter/media-proxy-addon).
-2. Once installed, the M-1 can connect through media-proxy to handle streaming sources.
+2. Once installed, your device can connect through media-proxy to handle streaming sources.
 3. Configure ESPHome packages that use media streaming, and they will automatically route through the add-on.
 
-📷 *Image placeholder: screenshot of streaming video playing on M-1.*
+📷 *Image placeholder: screenshot of streaming video playing on display.*
 
 ---
 
