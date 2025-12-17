@@ -9,8 +9,8 @@ This guide walks you through installing the HUB75 Studio firmware and integratin
 * A supported HUB75 controller (see [Supported Hardware](https://github.com/stuartparmenter/hub75-studio#supported-hardware) for latest list)
   - Apollo Automation M‑1 (rev4 or rev6)
   - Adafruit Matrix Portal S3
-* [ESPHome](https://esphome.io/) **2025.10.x+**
-* [Home Assistant](https://www.home-assistant.io/) **2025.10.x+**
+* [ESPHome](https://esphome.io/) **2025.12.x+**
+* [Home Assistant](https://www.home-assistant.io/) **2025.12.x+**
 
 ---
 
