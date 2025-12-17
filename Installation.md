@@ -68,7 +68,13 @@ After adoption:
 
 ---
 
-## Step 5: Customize Your Configuration
+## Step 5: Allow device to perform Home Assistant actions (optional)
+
+In the ESPHome integration settings, click on the settings wheel next to your device.  Check "Allow the device to perform Home Assistant actions."  This allows the device to get things like your weather forecast.
+
+---
+
+## Step 6: Customize Your Configuration
 
 The base configuration for your controller is available here:
 
